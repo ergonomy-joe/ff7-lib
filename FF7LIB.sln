@@ -1,0 +1,26 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 10.00
+# Visual Studio 2008
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FF7LIB", ".\FF7LIB.vcproj", "{50D4A760-A548-424E-9DDD-F22E777144F3}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "FF7SND", ".\FF7SND.vcproj", "{929AA20A-A881-4A26-AFEA-4B26EF33C581}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{50D4A760-A548-424E-9DDD-F22E777144F3}.Debug|Win32.ActiveCfg = Debug|Win32
+		{50D4A760-A548-424E-9DDD-F22E777144F3}.Debug|Win32.Build.0 = Debug|Win32
+		{50D4A760-A548-424E-9DDD-F22E777144F3}.Release|Win32.ActiveCfg = Release|Win32
+		{50D4A760-A548-424E-9DDD-F22E777144F3}.Release|Win32.Build.0 = Release|Win32
+		{929AA20A-A881-4A26-AFEA-4B26EF33C581}.Debug|Win32.ActiveCfg = Debug|Win32
+		{929AA20A-A881-4A26-AFEA-4B26EF33C581}.Debug|Win32.Build.0 = Debug|Win32
+		{929AA20A-A881-4A26-AFEA-4B26EF33C581}.Release|Win32.ActiveCfg = Release|Win32
+		{929AA20A-A881-4A26-AFEA-4B26EF33C581}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
